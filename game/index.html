@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<title>Lanterndeep — The Sunken Maze</title>
+<meta name="description" content="A torchlit descent through five procedurally generated stone mazes. Find the key, gather the gems, dodge the sentinels, unlock the drowned door.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="stage">
+  <canvas id="game" width="1280" height="800"></canvas>
+
+  <header id="hud" class="hidden">
+    <div class="hud-left">
+      <div id="hud-depth">Depth I · The Mossy Threshold</div>
+      <div id="hud-objective">Find the brass key</div>
+    </div>
+    <div class="hud-mid">
+      <span id="hud-hearts" title="Hearts"></span>
+      <span id="hud-key" title="Brass key"></span>
+      <span id="hud-gems" title="Sunken gems"></span>
+    </div>
+    <div class="hud-right">
+      <div id="hud-time">0:00</div>
+      <div id="hud-score">Score 0</div>
+    </div>
+  </header>
+
+  <div id="mapwrap" class="hidden">
+    <canvas id="minimap" width="196" height="196"></canvas>
+    <div id="maplabel">explored map</div>
+  </div>
+
+  <div id="toast" class="hidden"></div>
+
+  <section id="overlay"></section>
+
+  <nav id="pad" aria-label="Movement pad">
+    <button data-dir="up" class="pad-up" aria-label="Move up">▲</button>
+    <button data-dir="left" class="pad-left" aria-label="Move left">◀</button>
+    <button data-dir="right" class="pad-right" aria-label="Move right">▶</button>
+    <button data-dir="down" class="pad-down" aria-label="Move down">▼</button>
+  </nav>
+
+  <footer id="hintbar" class="hidden">
+    <span><b>WASD / ←↑→↓</b> move</span>
+    <span><b>P</b> pause</span>
+    <span><b>R</b> restart depth</span>
+    <span><b>M</b> sound</span>
+  </footer>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
